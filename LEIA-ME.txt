@@ -1,6 +1,10 @@
-LIVRO DE NATAL 3D
-1. Extraia o arquivo ZIP completo.
-2. Abra index.html em um navegador atualizado.
-3. Não mova os arquivos de lugar: mantenha style.css, script.js, musica.m4a e a pasta fotos junto do index.html.
-A música começa após o clique em “Estou pronta” e fica em looping.
-O projeto usa HTML, CSS e JavaScript separados.
+LIVRO DE NATAL — BOTÕES CORRIGIDOS
+1. Extraia o ZIP inteiro para uma pasta.
+2. Não separe nem renomeie os arquivos.
+3. Abra index.html no Chrome, Edge ou Firefox.
+4. Clique em “Estou pronta” para iniciar a música e depois em “Abrir meu presente”.
+Controles:
+- Próxima / Voltar: navegam pelas páginas.
+- Fotos: toque para ampliar; feche no X, fora da imagem ou com Esc.
+- Música: o botão no canto pausa e retoma a faixa.
+- Teclado: setas esquerda/direita navegam nas páginas.

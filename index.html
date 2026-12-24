@@ -6,11 +6,11 @@
 <title>Um pequeno presente de Natal 💜</title>
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<div class="warning" id="warning"><div class="warning-card"><div style="font-size:34px">🔔</div><h2>Cuidado com o volume!</h2><p>Ajuste o volume antes de continuar e prepare-se para abrir seu pequeno presente.</p><button class="open-btn" id="enter">Estou pronta 💜</button></div></div>
-<button class="sound hidden" id="sound">♫ Pausar música</button>
+<div class="warning" id="warning"><div class="warning-card"><div style="font-size:34px">🔔</div><h2>Cuidado com o volume!</h2><p>Ajuste o volume antes de continuar e prepare-se para abrir seu pequeno presente.</p><button type="button" class="open-btn" id="enter">Estou pronta 💜</button></div></div>
+<button type="button" class="sound hidden" id="sound">♫ Pausar música</button>
 <audio id="music" loop preload="auto"><source src="musica.m4a" type="audio/mp4"></audio>
 <main class="wrap"><div class="glow"></div><div class="book-shell"><div class="book" id="book">
-<section class="cover"><div class="orn">✦ ❄ ✦</div><p>um presente feito com carinho</p><h1>Nosso pequeno<br> Natal</h1><p>para minha princesa</p><button class="open-btn" id="open">Abrir meu presente ✨</button><div class="orn" style="margin-top:25px;margin-bottom:0">🎄 💜 🎄</div></section>
+<section class="cover"><div class="orn">✦ ❄ ✦</div><p>um presente feito com carinho</p><h1>Nosso pequeno<br> Natal</h1><p>para minha princesa</p><button type="button" class="open-btn" id="open">Abrir meu presente ✨</button><div class="orn" style="margin-top:25px;margin-bottom:0">🎄 💜 🎄</div></section>
 <div class="pages">
 <section class="page active">
 <div class="eyebrow">antes de tudo · uma coisinha minha</div>
@@ -22,7 +22,7 @@
 <section class="page"><div class="eyebrow">duas datas que moram em mim</div><h2>Eu lembro. ✨</h2><div class="timeline"><div class="date"><b>21 de março</b><span>Nosso primeiro beijo.</span></div><div class="date"><b>23 de maio</b><span>O dia em que te pedi em namoro.</span></div></div></section>
 <section class="page"><div class="eyebrow">um desejo de natal</div><div class="quote">Papai Noel, eu juro que esse ano me comportei… mas se ainda der tempo, queria muito que meu presente fosse ela. 🎁💜</div></section>
 <section class="page"><div class="eyebrow">feliz natal, mo</div><div class="quote">Obrigada por todos os momentos que fizeram parte da minha história. Que seu Natal seja lindo, leve e cheio de coisas boas. 💜</div><p class="small" style="text-align:center;margin-top:28px">com carinho, da sua mo.</p></section>
-<div class="nav"><button id="prev" disabled>← Voltar</button><span class="counter" id="counter">01 / 05</span><button id="next">Próxima →</button></div>
+<div class="nav"><button type="button" id="prev" disabled>← Voltar</button><span class="counter" id="counter">01 / 05</span><button type="button" id="next">Próxima →</button></div>
 </div></div></div></main>
-<div class="lightbox" id="lightbox"><button id="closeLight" aria-label="Fechar">×</button><img id="large" alt="Foto ampliada"></div>
+<div class="lightbox" id="lightbox"><button type="button" id="closeLight" aria-label="Fechar">×</button><img id="large" alt="Foto ampliada"></div>
 <script src="script.js" defer></script></body></html>
