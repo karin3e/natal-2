@@ -52,3 +52,12 @@ h2{font-weight:400;font-size:clamp(27px,4vw,42px);line-height:1.15;color:#263765
 .nav{position:relative;z-index:2}
 .nav button{letter-spacing:.3px}
 @media(max-width:600px){.page:before{inset:8px}.pages:after{width:6px}.page.active{animation-duration:.45s}}
+
+/* Correção de clique na capa: ornamentos não podem bloquear o botão */
+.cover::before,
+.cover::after { pointer-events: none !important; }
+.cover > * { position: relative; z-index: 2; }
+.cover::before { z-index: 0; }
+.cover::after { z-index: 1; }
+.cover .open-btn { position: relative; z-index: 5; pointer-events: auto; }
+.book.open .cover { visibility: hidden; }
