@@ -1,28 +1,212 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b42">
-<title>Um pequeno presente de Natal 💜</title>
-<link rel="stylesheet" href="style.css"></head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10152d">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Um Natal feito de saudade</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
 <body>
-<div class="warning" id="warning"><div class="warning-card"><div style="font-size:34px">🔔</div><h2>Cuidado com o volume!</h2><p>Ajuste o volume antes de continuar e prepare-se para abrir seu pequeno presente.</p><button type="button" class="open-btn" id="enter">Estou pronta 💜</button></div></div>
-<button type="button" class="sound hidden" id="sound">♫ Pausar música</button>
-<audio id="music" loop preload="auto"><source src="musica.m4a" type="audio/mp4"></audio>
-<main class="wrap"><div class="glow"></div><div class="book-shell"><div class="book" id="book">
-<section class="cover"><div class="orn">✦ ❄ ✦</div><p>um presente feito com carinho</p><h1>Nosso pequeno<br> Natal</h1><p>para minha princesa</p><button type="button" class="open-btn" id="open">Abrir meu presente ✨</button><div class="orn" style="margin-top:25px;margin-bottom:0">🎄 💜 🎄</div></section>
-<div class="pages">
-<section class="page active">
-<div class="eyebrow">antes de tudo · uma coisinha minha</div>
-<h2>Mo...</h2>
-<div class="note">mo. sei nem como dizer tudo mas desculpa ser so um site dnv , isso é oq eu mais sei fzr... do meu jeito, eu to com sdds da gnt, de todos momentos e sei q sou uma idiota e c ta seguindo sua vida mas... eu te amo, eu n quero desistir e sinto tantos sentimentos. sei q essa sebosa aq foi chata, sufocante e maluca. louca principalmente e chorona... eu tentei mudar varias coisas e quero continuar mudando. desculpa, eu prometi de dedinho esperar e aq to eu... sei q sua vida segue ass mas prfv olha com carinho esse livro de natal, n tem todas fotos pra n ser longo mas prfv? bjs</div>
-</section>
-<section class="page"><div class="eyebrow">alguns pedacinhos nossos</div><h2>Guardei esses momentos. 💜</h2><div class="photos">
-<img src="fotos/foto-1.jpg" alt="Foto de vocês juntas, momento 1"><img src="fotos/foto-2.jpg" alt="Foto de vocês juntas, momento 2"><img src="fotos/foto-3.jpg" alt="Foto de vocês juntas, momento 3"><img src="fotos/foto-4.jpg" alt="Foto de vocês juntas, momento 4"><img src="fotos/foto-5.jpg" alt="Foto de vocês juntas, momento 5"><img src="fotos/foto-6.jpg" alt="Foto de vocês juntas, momento 6"></div><p class="small">se quiser, toque em uma foto para ver maior.</p></section>
-<section class="page"><div class="eyebrow">duas datas que moram em mim</div><h2>Eu lembro. ✨</h2><div class="timeline"><div class="date"><b>21 de março</b><span>Nosso primeiro beijo.</span></div><div class="date"><b>23 de maio</b><span>O dia em que te pedi em namoro.</span></div></div></section>
-<section class="page"><div class="eyebrow">um desejo de natal</div><div class="quote">Papai Noel, eu juro que esse ano me comportei… mas se ainda der tempo, queria muito que meu presente fosse ela. 🎁💜</div></section>
-<section class="page"><div class="eyebrow">feliz natal, mo</div><div class="quote">Obrigada por todos os momentos que fizeram parte da minha história. Que seu Natal seja lindo, leve e cheio de coisas boas. 💜</div><p class="small" style="text-align:center;margin-top:28px">com carinho, da sua mo.</p></section>
-<div class="nav"><button type="button" id="prev" disabled>← Voltar</button><span class="counter" id="counter">01 / 05</span><button type="button" id="next">Próxima →</button></div>
-</div></div></div></main>
-<div class="lightbox" id="lightbox"><button type="button" id="closeLight" aria-label="Fechar">×</button><img id="large" alt="Foto ampliada"></div>
-<script src="script.js" defer></script></body></html>
+<div class="night" aria-hidden="true"></div>
+<div id="snow" aria-hidden="true"></div>
+<div class="lights" aria-hidden="true"></div>
+<audio id="music" src="musica.mp3" loop preload="metadata"></audio>
+
+<div class="warning" id="warning" role="dialog" aria-modal="true" aria-labelledby="warningTitle">
+  <div class="warning-card">
+    <div class="warning-icon" aria-hidden="true">♫</div>
+    <h1 id="warningTitle">Cuidado com o volume!</h1>
+    <p>Ajusta o volume antes de abrir, bê.</p>
+    <button class="gold-button" id="enter" type="button">Estou pronta <span aria-hidden="true">✦</span></button>
+  </div>
+</div>
+
+<main class="experience" id="experience" inert>
+  <header class="topbar">
+    <div class="identity"><span class="initials">K <i>♡</i> M</span><span class="identity-sub">Natal · 2026</span></div>
+    <button type="button" id="sound" class="utility" aria-pressed="false">♫ Tocar música</button>
+  </header>
+  <section class="stage" aria-label="Livro de Natal">
+    <div class="cover-stage" id="coverStage">
+      <div class="closed-book" id="closedBook">
+        <div class="cover-board">
+          <div class="foil-frame" aria-hidden="true"></div>
+          <div class="cover-stars" aria-hidden="true">✧　❅　✧</div>
+          <div class="cover-monogram">K <span>♡</span> M</div>
+          <h1>Um Natal<br><em>feito de saudade.</em></h1>
+          <div class="cover-dedication">Pra você, princesa.</div>
+          <div class="cover-ornament" aria-hidden="true">✦</div>
+          <div class="ribbon" aria-hidden="true"></div>
+          <button type="button" id="open" class="gold-button">Abrir meu presente <span aria-hidden="true">↗</span></button>
+          <div class="cover-year">25 de dezembro de 2026</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reader" id="reader" hidden>
+      <div class="book-frame">
+        <div class="paper-stack" aria-hidden="true"></div>
+        <div class="book" id="book">
+          <div class="spread" id="spread">
+            <div class="page-slot left" id="leftSlot"></div>
+            <div class="page-slot right" id="rightSlot"></div>
+          </div>
+          <div class="binding" aria-hidden="true"></div>
+          <div class="turn-layer" id="turnLayer" aria-hidden="true"></div>
+        </div>
+      </div>
+      <nav class="navigation" aria-label="Controles do livro">
+        <button type="button" id="prev" class="nav-btn"><span aria-hidden="true">‹</span> Voltar</button>
+        <div class="nav-center"><span id="counter" aria-live="polite"></span><div class="progress"><div id="progressFill"></div></div></div>
+        <button type="button" id="next" class="nav-btn">Próxima <span aria-hidden="true">›</span></button>
+      </nav>
+      <button type="button" id="backCover" class="text-button">Voltar à capa</button>
+    </div>
+  </section>
+  <footer>feito com carinho, por Karine.</footer>
+</main>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button type="button" id="closeLight" aria-label="Fechar foto">×</button>
+  <img id="large" alt="Lembrança ampliada">
+</div>
+
+<template class="page-template">
+  <article class="page letter">
+    <div class="page-head"><span>antes de tudo</span><span aria-hidden="true">❅</span></div>
+    <h2>Mo...</h2>
+    <div class="letter-text">mo. sei nem como dizer tudo mas desculpa ser so um site dnv isso é oq eu mais sei fzr do meu jeito. Eu to com sdds da gnt, de todos momentos... beijos... carinhos... tudo! e sei q sou uma idiota e c ta seguindo sua vida mas... eu te amo!! poxa, eu n quero desistir e sinto tantos sentimentos e lembranças q nunca quero apagar. Sei q essa sebosa aq foi chata, sufocante e maluca. Louca, biruta e principalmente chorona... eu tentei mudar varias coisas e quero continuar mudando. desculpa, eu prometi de dedinho esperar e aq to eu...  n consigo parar de pensar em vc, na gnt... eu sei q bê seguiu a vida mas prfv olha com carinho esse livro de natal, n tem todas fotos pra n ser longo pq sei q n gosta de coisa brega, mas prfv? bjs bb...</div>
+    <span class="letter-seal" aria-hidden="true">♡</span>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory date-page">
+    <div class="page-head"><span>um dia inesquecível</span><span aria-hidden="true">✧</span></div>
+    <h2><span class="date">21 de março</span>nosso primeiro beijo.</h2>
+    <button class="photo-frame tilt-left" type="button" data-photo="foto-1.jpg" aria-label="Ampliar foto"><img src="foto-1.jpg" alt="Uma lembrança de nós duas" draggable="false"></button>
+    <p class="caption">eu ainda lembro da sensação, mo.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory date-page lilac">
+    <div class="page-head"><span>o dia do pedido</span><span aria-hidden="true">♡</span></div>
+    <h2><span class="date">23 de maio</span>duas namoradas.</h2>
+    <button class="photo-frame tilt-right" type="button" data-photo="foto-2.jpg" aria-label="Ampliar foto"><img src="foto-2.jpg" alt="Nós duas juntas" draggable="false"></button>
+    <p class="caption">eu fui tão feliz sendo sua namorada.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory">
+    <div class="page-head"><span>12 de junho</span><span aria-hidden="true">✦</span></div>
+    <h2>Meu primeiro dia<br>dos namorados.</h2>
+    <button class="photo-frame" type="button" data-photo="foto-3.jpg" aria-label="Ampliar foto"><img src="foto-3.jpg" alt="Uma fotografia de nós duas" draggable="false"></button>
+    <p class="caption">e foi com vc. que sorte a minha.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory">
+    <div class="page-head"><span>nossos momentos</span><span aria-hidden="true">♡</span></div>
+    <h2>Saudade das<br>nossas bobeiras.</h2>
+    <button class="photo-frame tilt-left" type="button" data-photo="foto-4.jpg" aria-label="Ampliar foto"><img src="foto-4.jpg" alt="Nós duas brincando" draggable="false"></button>
+    <p class="caption">até as coisas mais bestas com tu eram incríveis.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page video-page night-page">
+    <div class="page-head"><span>uma lembrança em movimento</span><span aria-hidden="true">✦</span></div>
+    <h2>Queria reviver isso.</h2>
+    <div class="film"><video src="video-1.mp4" poster="capa-video-1.jpg" controls muted playsinline loop preload="metadata"></video></div>
+    <p class="caption">só mais um pouquinho...</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory lilac">
+    <div class="page-head"><span>nenem</span><span aria-hidden="true">♡</span></div>
+    <h2>Meu abraço<br>favorito.</h2>
+    <button class="photo-frame tilt-right" type="button" data-photo="foto-5.jpg" aria-label="Ampliar foto"><img src="foto-5.jpg" alt="Uma lembrança de um abraço" draggable="false"></button>
+    <p class="caption">sdds de ficar pertinho de vc.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory">
+    <div class="page-head"><span>a gente</span><span aria-hidden="true">❅</span></div>
+    <h2>Eu guardo<br>com carinho.</h2>
+    <button class="photo-frame tilt-left" type="button" data-photo="foto-6.jpg" aria-label="Ampliar foto"><img src="foto-6.jpg" alt="Nós duas juntas em uma fotografia" draggable="false"></button>
+    <p class="caption">tem lembranças que eu nunca vou querer apagar.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page video-page night-page">
+    <div class="page-head"><span>saudade da gnt</span><span aria-hidden="true">✧</span></div>
+    <h2>Olha nós duas, bê.</h2>
+    <div class="film"><video src="video-2.mp4" poster="capa-video-2.jpg" controls muted playsinline loop preload="metadata"></video></div>
+    <p class="caption">como eu queria ter aproveitado mais.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory">
+    <div class="page-head"><span>nega</span><span aria-hidden="true">♡</span></div>
+    <h2>Todos aqueles<br>beijos...</h2>
+    <button class="photo-frame tilt-right" type="button" data-photo="foto-7.webp" aria-label="Ampliar foto"><img src="foto-7.webp" alt="Um pedacinho da nossa história" draggable="false"></button>
+    <p class="caption">acho q nunca vou esquecer.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory lilac">
+    <div class="page-head"><span>aprendendo ainda</span><span aria-hidden="true">✦</span></div>
+    <h2>Desculpa, mo.</h2>
+    <button class="photo-frame" type="button" data-photo="foto-8.webp" aria-label="Ampliar foto"><img src="foto-8.webp" alt="Uma lembrança carinhosa" draggable="false"></button>
+    <p class="caption apology">aprendi tanta coisa com vc, até tomar banho KKKKK. ainda tenho muito a mudar.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page video-page night-page">
+    <div class="page-head"><span>mais uma lembrança</span><span aria-hidden="true">✦</span></div>
+    <h2>Tem coisas que<br>ficam na memória.</h2>
+    <div class="film"><video src="video-3.mp4" poster="capa-video-3.jpg" controls muted playsinline loop preload="metadata"></video></div>
+    <p class="caption">e eu lembro de tanta coisa...</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page memory wide-photo">
+    <div class="page-head"><span>meu cantinho de saudade</span><span aria-hidden="true">♡</span></div>
+    <h2>A gente era tão<br>bonitinha, né?</h2>
+    <button class="photo-frame tilt-left" type="button" data-photo="foto-9.webp" aria-label="Ampliar foto"><img src="foto-9.webp" alt="Nós duas sorrindo" draggable="false"></button>
+    <p class="caption">obg por todos os momentos, princesa.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page eyes-page night-page">
+    <div class="page-head"><span>aqueles olhinhos</span><span aria-hidden="true">✧</span></div>
+    <h2>Teus olhos...</h2>
+    <button class="eyes-photo" type="button" data-photo="foto-10.webp" aria-label="Ampliar foto dos olhos"><img src="foto-10.webp" alt="Nossos olhos" draggable="false"></button>
+    <p class="caption">meus olhos ainda procuram os teus.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page wish lilac">
+    <div class="page-head"><span>meu pedido de natal</span><span aria-hidden="true">❅</span></div>
+    <h2>Papai Noel...</h2>
+    <p class="wish-intro">esse ano eu já sabia oq queria de presente.</p>
+    <button type="button" class="gift" id="giftButton" aria-expanded="false" aria-label="Abrir o presente">
+      <span class="gift-lid"><i></i></span><span class="gift-body"></span><span class="gift-ribbon"></span><span class="gift-heart">♡</span>
+    </button>
+    <p class="gift-hint" id="giftHint">toca na caixinha, mo.</p>
+    <p class="gift-message" id="giftMessage" hidden>vc debaixo da minha árvore KKKKK. era meu pedido, bê.</p>
+  </article>
+</template>
+<template class="page-template">
+  <article class="page ending night-page">
+    <div class="page-head"><span>com carinho</span><span aria-hidden="true">✦</span></div>
+    <div class="final-star" aria-hidden="true">✧</div>
+    <h2>Feliz Natal,<br><em>minha princesa.</em></h2>
+    <p>eu te amo e sinto sua falta. mas acima de tudo, desejo q vc esteja bem e seja feliz.</p>
+    <p class="signature">bjs, da sua mo. ♡<br><small>Karine</small></p>
+  </article>
+</template>
+<noscript><div class="no-script">Ative o JavaScript no navegador para abrir o livro e tocar a música.</div></noscript>
+</body>
+</html>

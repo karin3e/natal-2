@@ -1,10 +1,19 @@
-LIVRO DE NATAL — BOTÕES CORRIGIDOS
-1. Extraia o ZIP inteiro para uma pasta.
-2. Não separe nem renomeie os arquivos.
-3. Abra index.html no Chrome, Edge ou Firefox.
-4. Clique em “Estou pronta” para iniciar a música e depois em “Abrir meu presente”.
-Controles:
-- Próxima / Voltar: navegam pelas páginas.
-- Fotos: toque para ampliar; feche no X, fora da imagem ou com Esc.
-- Música: o botão no canto pausa e retoma a faixa.
-- Teclado: setas esquerda/direita navegam nas páginas.
+UM NATAL FEITO DE SAUDADE — K + M
+
+Abra index.html depois de extrair TODO o ZIP. Não abra diretamente dentro do ZIP.
+Todos os arquivos devem ficar juntos, na mesma pasta, sem criar subpastas.
+
+O projeto contém HTML, CSS, JavaScript, as 6 fotos anteriores + 4 novas,
+3 vídeos sem faixa de áudio e o MP3 enviado por Karine.
+A música começa após o botão "Estou pronta" e repete automaticamente.
+É possível pausar/retomar a música durante todo o livro.
+
+Em computadores: duas páginas lado a lado, com virada 3D.
+Em celulares: uma página por vez, com controles abaixo do livro.
+As fotografias podem ser ampliadas. Os vídeos tocam sem áudio na página
+e param ao sair dela. Você também pode controlá-los diretamente.
+
+Para compartilhar por link, publique os arquivos na mesma pasta do
+serviço de hospedagem de sua preferência. Atenção: fotos e vídeos são
+pessoais, então use acesso restrito se quiser manter a privacidade.
+Nenhum arquivo é enviado a servidores pelo código do livro.
