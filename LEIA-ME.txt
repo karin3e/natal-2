@@ -1,0 +1,12 @@
+LIVRO DE NATAL — PARA VOCÊ 💙💜
+
+Como abrir:
+1. Extraia o ZIP inteiro para uma pasta.
+2. Abra o arquivo index.html no navegador (Chrome, Edge ou Safari).
+3. No celular, envie a pasta para uma hospedagem estática para compartilhar um link público.
+
+Importante:
+- Mantenha a pasta assets junto do index.html.
+- A música começa depois do clique em “ABRIR MEU PRESENTE” e fica em looping.
+- O botão de música permite pausar e retomar.
+- O site funciona melhor hospedado (por exemplo, GitHub Pages ou Netlify).
